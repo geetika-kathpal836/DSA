@@ -566,4 +566,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/geetika-kathpal836/DSA/tree/master/0173-binary-search-tree-iterator) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/geetika-kathpal836/DSA/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/geetika-kathpal836/DSA/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
