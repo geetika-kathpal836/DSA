@@ -1,15 +1,15 @@
 class Solution {
     public int rob(int[] nums) {
-        int[] dp=new int[nums.length];
-        dp[0]=nums[0];
+        if(nums.length==1) return nums[0];
+        int prev1=nums[0];
+        int prev2=0;
         for(int index=1;index<nums.length;index++){
-            int pick=nums[index];
-            if(index>1){
-                pick+=dp[index-2];
-            }
-            int notpick=0+dp[index-1];
-            dp[index]=Math.max(pick,notpick);
+            int pick=nums[index]+prev2;
+            int notpick=0+prev1;
+            int current=Math.max(pick,notpick);
+            prev2=prev1;
+            prev1=current;
         }
-        return dp[nums.length-1];
+        return prev1;
     }
 }
