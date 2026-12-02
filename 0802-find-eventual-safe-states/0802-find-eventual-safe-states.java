@@ -1,35 +1,28 @@
 class Solution {
     public List<Integer> eventualSafeNodes(int[][] graph) {
-        ArrayList<ArrayList<Integer>> adj=new ArrayList<>();
-        int[] indegree=new int[graph.length];
+        List<Integer> ans=new ArrayList<>();
+        int[] vis=new int[graph.length];
+        int[] pathvis=new int[graph.length];
+        //int[] check=new int[graph.length];
         for(int i=0;i<graph.length;i++){
-            adj.add(new ArrayList<Integer>());
-        }
-        for(int i=0;i<graph.length;i++){
-            for(int it:graph[i]){
-                adj.get(it).add(i);
-                indegree[i]++;
+            if(vis[i]==0){
+                dfs(graph,vis,pathvis,ans,i);
             }
-        }
-        Queue<Integer> q=new LinkedList<>();
-        List<Integer> ans=new LinkedList<>();
-        for(int i=0;i<indegree.length;i++){
-            if(indegree[i]==0){
-                q.offer(i);
-            }
-        }
-        while(!q.isEmpty()){
-            int node=q.poll();
-            ans.add(node);
-            for(int it:adj.get(node)){
-                indegree[it]--;
-                if(indegree[it]==0){
-                    q.offer(it);
-                }
-            }
-            
         }
         Collections.sort(ans);
         return ans;
+    }
+    public boolean dfs(int[][] graph, int[] vis, int[] pathvis, List<Integer> check,int vertex){
+        vis[vertex]=1;
+        pathvis[vertex]=1;
+        for(int i=0;i<graph[vertex].length;i++){
+            if(vis[graph[vertex][i]]==0){
+                if(dfs(graph,vis,pathvis,check,graph[vertex][i])==true) return true;   //cycle found
+            }
+            else if(pathvis[graph[vertex][i]]==1) return true;
+        }
+        pathvis[vertex]=0;
+        check.add(vertex);
+        return false;
     }
 }
