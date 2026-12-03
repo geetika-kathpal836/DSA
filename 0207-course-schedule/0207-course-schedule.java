@@ -6,10 +6,10 @@ class Solution {
             adj.add(new ArrayList<>());
         }
         for(int i=0;i<prerequisites.length;i++){
-            int u=prerequisites[i][0];
-            int v=prerequisites[i][1];
-            adj.get(u).add(v);
-            indegree[v]++;
+            int task=prerequisites[i][0];
+            int prereq=prerequisites[i][1];
+            adj.get(prereq).add(task);
+            indegree[task]++;
         }
         Queue<Integer> q=new LinkedList<>();
         int cnt=0;
