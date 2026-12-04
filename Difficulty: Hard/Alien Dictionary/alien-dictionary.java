@@ -1,60 +1,55 @@
 class Solution {
     public String findOrder(String[] words) {
         // code here
-        ArrayList<ArrayList<Integer>> adj=new ArrayList<>();
+        StringBuilder sb=new StringBuilder();
+        ArrayList<ArrayList<Character>> arrl=new ArrayList<>();
         for(int i=0;i<26;i++){
-            adj.add(new ArrayList<>());
+            arrl.add(new ArrayList<Character>());
         }
+        int[] exists=new int[26];
         int[] indegree=new int[26];
-        boolean exists[]= new boolean[26];
-        for(String word:words){
-            for(char ch:word.toCharArray()){
-                exists[ch-'a']=true;
+        for(String s:words){
+            for(char ch:s.toCharArray()){
+                exists[ch-'a']=1;
             }
         }
         for(int i=0;i<words.length-1;i++){
             String s1=words[i];
             String s2=words[i+1];
-            boolean found= false;
-            int len=Math.min(s1.length(), s2.length());
-            for(int j=0;j<len;j++){
+            if(s1.length()>s2.length() && s1.startsWith(s2)) return "";
+            for(int j=0;j<Math.min(s1.length(),s2.length());j++){
                 if(s1.charAt(j)!=s2.charAt(j)){
-                    adj.get(s1.charAt(j)-'a').add(s2.charAt(j)-'a');
+                    arrl.get(s1.charAt(j)-'a').add(s2.charAt(j));
                     indegree[s2.charAt(j)-'a']++;
-                    found=true;
                     break;
                 }
             }
-            if(!found && s1.length()>s2.length()){
-                return "";
-            }
         }
-        int total=0;
+        Queue<Character> q=new LinkedList<>();
+        int totalexists=0;
         for(int i=0;i<26;i++){
-            if(exists[i]){
-                total++;
-            }
-        }
-        Queue<Integer> q=new LinkedList<>();
-        for(int i=0;i<26;i++){
-            if(exists[i] && indegree[i]==0){
-                q.offer(i);
-            }
-        }
-        int cnt=0;
-        String ans="";
-        while(!q.isEmpty()){
-            int node=q.poll();
-            ans=ans+(char)(node+'a');
-            cnt++;
-            for(int it:adj.get(node)){
-                indegree[it]--;
-                if(indegree[it]==0){
-                    q.offer(it);
+            if(exists[i]==1){
+                totalexists++;
+                if(indegree[i]==0){
+                    q.offer((char)(i+'a'));
                 }
             }
         }
-        if(cnt==total) return ans;
+        
+        int cnt=0;
+        while(!q.isEmpty()){
+            char c=q.poll();
+            cnt++;
+            sb.append(c);
+            for(int i=0;i<arrl.get(c-'a').size();i++){
+                
+                indegree[arrl.get(c-'a').get(i)-'a']--;
+                if(indegree[arrl.get(c-'a').get(i)-'a']==0){
+                    q.offer(arrl.get(c-'a').get(i));
+                }
+            }
+        }
+        if(cnt==totalexists) return sb.toString();
         return "";
     }
 }
