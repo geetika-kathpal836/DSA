@@ -1,17 +1,22 @@
 class Solution {
     public int minimumTotal(List<List<Integer>> triangle) {
         int n=triangle.size();
-        int[][] dp=new int[n][n];
+        List<Integer> next=new ArrayList<>();
         for(int i=0;i<n;i++){
-            dp[n-1][i]=triangle.get(n-1).get(i);
+            next.add(triangle.get(n-1).get(i));
         }
         for(int i=n-2;i>=0;i--){
+            List<Integer> curr=new ArrayList<>(Collections.nCopies(i+1,0));
             for(int j=i;j>=0;j--){
-                int down=triangle.get(i).get(j)+dp[i+1][j];
-                int diagonal=triangle.get(i).get(j)+dp[i+1][j+1];
-                dp[i][j]=Math.min(down,diagonal);
+                int down=triangle.get(i).get(j)+next.get(j);
+                int diagonal=triangle.get(i).get(j)+next.get(j+1);
+                curr.set(j,Math.min(down,diagonal));
+            }
+            next.clear();
+            for(int k=0;k<curr.size();k++){
+                next.add(curr.get(k));
             }
         }
-        return dp[0][0];
+        return next.get(0);
     }
 }
