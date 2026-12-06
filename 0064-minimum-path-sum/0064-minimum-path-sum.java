@@ -26,12 +26,6 @@ class Solution {
         }else{
             left+=solve(grid,dp,i,j-1);
         }
-        if(up==Integer.MAX_VALUE){
-            return dp[i][j]=left;
-        }
-        if(left==Integer.MAX_VALUE){
-            return dp[i][j]=up;
-        }
         return dp[i][j]=Math.min(up,left);
     }
 }
