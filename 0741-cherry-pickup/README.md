@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/cherry-pickup">741. Cherry Pickup</a></h2><h3>Hard</h3><hr><p>You are given an <code>n x n</code> <code>grid</code> representing a field of cherries, each cell is one of three possible integers.</p>
+<h2><a href="https://leetcode.com/problems/cherry-pickup/">741. Cherry Pickup</a></h2><h3>Hard</h3><hr><p>You are given an <code>n x n</code> <code>grid</code> representing a field of cherries, each cell is one of three possible integers.</p>
 
 <ul>
 	<li><code>0</code> means the cell is empty, so you can pass through,</li>
