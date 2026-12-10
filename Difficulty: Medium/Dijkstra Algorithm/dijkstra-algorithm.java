@@ -2,31 +2,42 @@ class Solution {
     public ArrayList<Integer> dijkstra(ArrayList<ArrayList<ArrayList<Integer>>> adj,
                                        int src) {
         // code here
-        PriorityQueue<Pair> pq=new PriorityQueue<Pair>((x,y)->x.distance-y.distance);
         ArrayList<Integer> ans=new ArrayList<>(Collections.nCopies(adj.size(),Integer.MAX_VALUE));
+        TreeSet<Pair> st=new TreeSet<>();
         ans.set(src,0);
-        pq.offer(new Pair(0,src));
-        while(!pq.isEmpty()){
-            Pair p=pq.poll();
+        st.add(new Pair(0,src));
+        while(!st.isEmpty()){
+            Pair p=st.pollFirst();
             int currdistance=p.distance;
             int currnode=p.node;
             for(int i=0;i<adj.get(currnode).size();i++){
-                int node=adj.get(currnode).get(i).get(0);
+                int adjnode=adj.get(currnode).get(i).get(0);
                 int dist=adj.get(currnode).get(i).get(1);
-                if(currdistance+dist<ans.get(node)){
-                    pq.offer(new Pair(currdistance+dist,node));
-                    ans.set(node,currdistance+dist);
+                if(currdistance+dist<ans.get(adjnode)){
+                    if(ans.get(adjnode)!=Integer.MAX_VALUE){
+                        st.remove(new Pair(ans.get(adjnode),adjnode));
+                    }
+                    ans.set(adjnode,currdistance+dist);
+                    st.add(new Pair(ans.get(adjnode),adjnode));
                 }
             }
         }
         return ans;
     }
 }
-class Pair{
+class Pair implements Comparable<Pair>{
     int distance;
     int node;
     Pair(int distance, int node){
         this.distance=distance;
         this.node=node;
+    }
+    @Override
+    public int compareTo(Pair other){
+        if(this.distance!=other.distance){
+            return Integer.compare(this.distance,other.distance);
+        }else{
+            return Integer.compare(this.node,other.node);
+        }
     }
 }
