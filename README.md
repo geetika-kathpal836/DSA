@@ -207,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/geetika-kathpal836/DSA/tree/master/0171-excel-sheet-column-number) |
 | [0204-count-primes](https://github.com/geetika-kathpal836/DSA/tree/master/0204-count-primes) |
 | [0380-insert-delete-getrandom-o1](https://github.com/geetika-kathpal836/DSA/tree/master/0380-insert-delete-getrandom-o1) |
+| [0390-elimination-game](https://github.com/geetika-kathpal836/DSA/tree/master/0390-elimination-game) |
 | [0509-fibonacci-number](https://github.com/geetika-kathpal836/DSA/tree/master/0509-fibonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/geetika-kathpal836/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/geetika-kathpal836/DSA/tree/master/1513-number-of-substrings-with-only-1s) |
@@ -493,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/geetika-kathpal836/DSA/tree/master/0050-powx-n) |
+| [0390-elimination-game](https://github.com/geetika-kathpal836/DSA/tree/master/0390-elimination-game) |
 | [0509-fibonacci-number](https://github.com/geetika-kathpal836/DSA/tree/master/0509-fibonacci-number) |
 ## Bit Manipulation
 |  |
