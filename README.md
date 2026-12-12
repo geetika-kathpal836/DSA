@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/geetika-kathpal836/DSA/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/geetika-kathpal836/DSA/tree/master/0011-container-with-most-water) |
 | [0036-valid-sudoku](https://github.com/geetika-kathpal836/DSA/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/geetika-kathpal836/DSA/tree/master/0037-sudoku-solver) |
 | [0054-spiral-matrix](https://github.com/geetika-kathpal836/DSA/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/geetika-kathpal836/DSA/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/geetika-kathpal836/DSA/tree/master/0063-unique-paths-ii) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/geetika-kathpal836/DSA/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/geetika-kathpal836/DSA/tree/master/0037-sudoku-solver) |
 | [0054-spiral-matrix](https://github.com/geetika-kathpal836/DSA/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/geetika-kathpal836/DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/geetika-kathpal836/DSA/tree/master/0064-minimum-path-sum) |
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/geetika-kathpal836/DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/geetika-kathpal836/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0036-valid-sudoku](https://github.com/geetika-kathpal836/DSA/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/geetika-kathpal836/DSA/tree/master/0037-sudoku-solver) |
 | [0076-minimum-window-substring](https://github.com/geetika-kathpal836/DSA/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/geetika-kathpal836/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/geetika-kathpal836/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -310,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/geetika-kathpal836/DSA/tree/master/0037-sudoku-solver) |
 | [0126-word-ladder-ii](https://github.com/geetika-kathpal836/DSA/tree/master/0126-word-ladder-ii) |
 | [0257-binary-tree-paths](https://github.com/geetika-kathpal836/DSA/tree/master/0257-binary-tree-paths) |
 ## Heap (Priority Queue)
@@ -632,4 +636,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/geetika-kathpal836/DSA/tree/master/0062-unique-paths) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/geetika-kathpal836/DSA/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/geetika-kathpal836/DSA/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
