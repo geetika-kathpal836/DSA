@@ -6,24 +6,24 @@ class Solution {
         }
         if(sum%2!=0) return false;
         int target=sum/2;
-        int[][] dp=new int[nums.length][target+1];
+        boolean[][] dp=new boolean[nums.length][target+1];
         for(int i=0;i<nums.length;i++){
-            Arrays.fill(dp[i],-1);
+            dp[i][0]=true;
         }
-        return solve(dp,nums,nums.length-1,target);
+        if(nums[0]<=target){
+            dp[0][nums[0]]=true;
+        }
+        for(int i=1;i<nums.length;i++){
+            for(int j=1;j<=target;j++){
+                boolean nottake=dp[i-1][j];
+                boolean take=false;
+                if(nums[i]<=j){
+                    take=dp[i-1][j-nums[i]];
+                }
+                dp[i][j]=nottake||take;
+            }
+        }
+        return dp[nums.length-1][target];
     }
-    public boolean solve(int[][] dp, int[] nums, int index, int target){
-        if(target==0) return true;
-        if(index==0) return nums[0]==target;
-        if(dp[index][target]!=-1){
-            return dp[index][target]==1?true:false;
-        }
-        boolean nottake=solve(dp,nums,index-1,target);
-        boolean take=false;
-        if(nums[index]<=target){
-            take=solve(dp,nums,index-1,target-nums[index]);
-        }
-        dp[index][target]=nottake||take?1:0;
-        return dp[index][target]==1?true:false;
-    }
+    
 }
