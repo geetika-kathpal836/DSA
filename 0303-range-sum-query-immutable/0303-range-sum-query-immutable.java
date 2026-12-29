@@ -5,11 +5,18 @@ class NumArray {
     }
     
     public int sumRange(int left, int right) {
-        int sum=0;
+        int size= right-left+1;
+        int[] prefixsum=new int[size];
+        int j=0;
         for(int i=left;i<=right;i++){
-            sum+=obj[i];
+            if(i==left){
+                prefixsum[j]=obj[i];
+            }else{
+                prefixsum[j]=obj[i]+prefixsum[j-1];
+            }
+            j++;
         }
-        return sum;
+        return prefixsum[size-1];
     }
 }
 
