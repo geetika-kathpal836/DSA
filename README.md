@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/geetika-kathpal836/DSA/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/geetika-kathpal836/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/geetika-kathpal836/DSA/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/geetika-kathpal836/DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/geetika-kathpal836/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/geetika-kathpal836/DSA/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/geetika-kathpal836/DSA/tree/master/0303-range-sum-query-immutable) |
@@ -305,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/geetika-kathpal836/DSA/tree/master/0127-word-ladder) |
 | [0169-majority-element](https://github.com/geetika-kathpal836/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/geetika-kathpal836/DSA/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/geetika-kathpal836/DSA/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/geetika-kathpal836/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/geetika-kathpal836/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/geetika-kathpal836/DSA/tree/master/0347-top-k-frequent-elements) |
@@ -400,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/geetika-kathpal836/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/geetika-kathpal836/DSA/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/geetika-kathpal836/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0992-subarrays-with-k-different-integers](https://github.com/geetika-kathpal836/DSA/tree/master/0992-subarrays-with-k-different-integers) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/geetika-kathpal836/DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -502,6 +505,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/geetika-kathpal836/DSA/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/geetika-kathpal836/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/geetika-kathpal836/DSA/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/geetika-kathpal836/DSA/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/geetika-kathpal836/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/geetika-kathpal836/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/geetika-kathpal836/DSA/tree/master/0347-top-k-frequent-elements) |
@@ -523,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/geetika-kathpal836/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/geetika-kathpal836/DSA/tree/master/0229-majority-element-ii) |
 ## Recursion
 |  |
 | ------- |
